@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lenteja Express</title>
+  <link rel="stylesheet" href="css/style.css">
+  <
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Lenteja Express</h1>
+      </div>
+      <nav class="nav" id="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#menu">Menú</a>
+        <a href="#locales">Locales</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="btn btn-primary" id="btnReserva">Reservar</button>
+      <button id="btnToggle" class="nav-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h2>Sabores que despiertan sonrisas</h2>
+        <p>Experimenta la revolución culinaria vegana. Platos exquisitos preparados con amor, ingredientes frescos y un compromiso con tu salud y el planeta.</p>
+        <div class="hero-cta">
+          <a href="#menu" class="btn btn-light">Ver Menú</a>
+          <a href="#contacto" class="btn btn-outline">Contacto / Pedido</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="img/img.11.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- MENÚ -->
+  <section id="menu" class="section">
+    <div class="container">
+      <h2 class="section-title">Nuestro Menú</h2>
+      <p class="section-sub">Selecciona entre menú del día, bowl, burritos hasta hamburguesas.</p>
+      <div class="menu-grid">
+
+        <article class="menu-item">
+          <img src="img/img.4.jpg" alt="">
+          <h3>Menú del día</h3>
+          <p class="desc">Variedad todos los días de la semana para que puedas tener un rico y saludable  almuerzo.</p>
+          <p class="price">$19,500COP</p>
+        </article>
+
+        <article class="menu-item">
+          <img src="img/img.12.jpg" alt="">
+          <h3>Picada</h3>
+          <p class="desc">Un toque de sabor de todas nuestras proteínas, tofú, champiñones y papas criollas.</p>
+          <p class="price">$32,000</p>
+        </article>
+
+        
+
+        <article class="menu-item">
+          <img src="img/img.10.jpg" alt="">
+          <h3>Pizza de vegetales</h3>
+          <p class="desc">Delicios cheddar vegano, con chicharrón de berenjenas, salsa y proteína.</p>
+          <p class="price">$29,000</p>
+        </article>
+
+      </div>
+      <div class="more-menu">
+        <a href="#" class="btn btn-primary">Ver Menú Completo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCALES -->
+  <section id="locales" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">¿Donde nos encuentras?</h2>
+      <div class="locations">
+        <div class="loc">
+          <h3>Cl. 53 #43 - 65, La Candelaria, Medellín, La Candelaria, Medellín, Antioquia</h3>
+          <a href="https://maps.app.goo.gl/vu4jY1WJjcGEVCu38">Google Maps</a>
+         
+        </div>
+        <div class="loc">
+          <h3>Horario</h3>
+          <p>Lunes a Jueves 12:00pm a 8:45pm</p>
+          <p>Viernes y Sábados 12:00pm a 9:45pm</p>
+          <p>No abrimos Domingos y festivos.</p>
+          
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section id="galeria" class="section">
+    <div class="container">
+      <h2 class="section-title">Galería</h2>
+      <div class="gallery" id="gallery">
+        <!-- slider simple -->
+        <div class="slide active"><img src="img/img.9.jpg" alt=""></div>
+        <div class="slide"><img src="img/img.6.jpg" alt=""></div>
+        <div class="slide"><img src="img/img.14.jpg" alt=""></div>
+      </div>
+      <div class="gallery-controls">
+        <button id="prev">‹</button>
+        <button id="next">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Testimonios</h2>
+      <div class="testimonials">
+        <blockquote>
+          <p>"Encantador, ameno, muy cómodo y lindo, en pleno centro de Medellín. Para almorzar toda la semana puedes comprar tiquetera, almuerzas delicioso y a buen precio. Todos allí son super buena onda.."</p>
+          <cite>- Melina P.</cite>
+        </blockquote>
+        <blockquote>
+          <p>"Fuimos en dos ocasiones. Comida deliciosa y buena relación calidad precio. Deliciosa la hamburguesa y los perritos calientes pero lo mejor, el ceviche. Espectacular! Recomiendo!!!"</p>
+          <cite>- Laura J.</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO / RESERVA -->
+  <section id="contacto" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title">Reserva o pide aquí</h2>
+      <div class="contact-grid">
+        <form id="contactForm" class="form">
+          <input type="text" id="name" placeholder="Tu nombre" required />
+          <input type="tel" id="phone" placeholder="Teléfono" />
+          <input type="email" id="email" placeholder="Correo" required />
+          <textarea id="msg" rows="4" placeholder="Tu mensaje / pedido" required></textarea>
+          <div class="form-row">
+            <input type="date" id="date" />
+            <input type="time" id="time" />
+          </div>
+          <button class="btn btn-primary" type="submit">Enviar</button>
+          <p id="formMessage" class="form-message"></p>
+        </form>
+
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Lenteja Express</p>
+      <nav class="foot-nav">
+        <a href="#">Términos</a>
+        <a href="#">Privacidad</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
